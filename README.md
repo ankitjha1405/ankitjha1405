@@ -50,20 +50,28 @@ open_to: PM roles, early startups,
 <sub>AI operating system for adult life: money, goals, calculators, mentorship.</sub><br>
 <sub>`Next.js` `Supabase` `Claude API`</sub>
 
+<hr>
+
 <a href="https://burp-battle.vercel.app/"><img width="100%" alt="Burp Battle gameplay" src="./assets/burp-battle.gif"></a>
 **[Burp Battle](https://burp-battle.vercel.app/)** `GAME`<br>
 <sub>Party game: eat, charge, burp your rival into a wall. Sells its own ad slots over UPI.</sub><br>
 <sub>`JS` `Vercel Functions` `UPI`</sub>
+
+<hr>
 
 <a href="https://github.com/ankitjha1405/agentic-office"><img width="100%" alt="Agentic Office" src="./assets/lab-agentic-office.svg"></a>
 **[Agentic Office](https://github.com/ankitjha1405/agentic-office)** `OPEN SOURCE`<br>
 <sub>A software company of 55 AI agents run from Claude Code, with approval gates and Jira sync.</sub><br>
 <sub>`Claude Code` `Python`</sub>
 
+<hr>
+
 <a href="https://github.com/ankitjha1405/haunted-terminal"><img width="100%" alt="Haunted Terminal" src="./assets/lab-haunted-terminal.svg"></a>
 **[Haunted Terminal](https://github.com/ankitjha1405/haunted-terminal)** `OPEN SOURCE`<br>
 <sub>A local Gemma ghost that haunts zsh.</sub><br>
 <sub>`Gemma` `zsh` `local LLM`</sub>
+
+<hr>
 
 </td>
 <td width="50%" valign="top">
@@ -73,20 +81,28 @@ open_to: PM roles, early startups,
 <sub>Practice-first learning for early-career PMs. You don't need another course, you need reps.</sub><br>
 <sub>`Next.js` `TypeScript`</sub>
 
+<hr>
+
 <a href="https://gtabihar.ankitjha1405.tech/"><img width="100%" alt="GTA Bihar" src="./assets/gta-bihar.gif"></a>
 **[GTA Bihar](https://gtabihar.ankitjha1405.tech/)** `GAME`<br>
 <sub>Open-world browser game on a real OpenStreetMap Patna, with real time and weather.</sub><br>
 <sub>`three.js` `OSM` `Neon`</sub>
+
+<hr>
 
 <a href="https://magical-chess.vercel.app/"><img width="100%" alt="Magical Chess 3D board" src="./assets/magical-chess.gif"></a>
 **[Magical Chess](https://magical-chess.vercel.app/)** `WebXR`<br>
 <sub>Wizard chess on your table in AR. Speak your moves, cast spells, duel online.</sub><br>
 <sub>`three.js` `WebXR` `PeerJS`</sub>
 
+<hr>
+
 <img width="100%" alt="Oscar personal AI system" src="./assets/lab-oscar.svg"><br>
 <b>Oscar</b> <code>PRIVATE</code><br>
 <sub>My personal AI system: one brain on Telegram, specialist agents, approval tiers, one task board.</sub><br>
 <sub>`Claude` `MCP` `Telegram`</sub>
+
+<hr>
 
 </td>
 </tr>
