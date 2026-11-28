@@ -43,7 +43,7 @@ open_to: PM roles, early startups,
 
 <table>
 <tr>
-<td width="33%" valign="top">
+<td width="50%" valign="top">
 
 <a href="https://hustlkr.in/"><img width="100%" alt="Hustlkr landing page" src="./assets/hustlkr.gif"></a>
 **[Hustlkr](https://hustlkr.in/)** `LIVE`<br>
@@ -55,36 +55,33 @@ open_to: PM roles, early startups,
 <sub>Party game: eat, charge, burp your rival into a wall. Sells its own ad slots over UPI.</sub><br>
 <sub>`JS` `Vercel Functions` `UPI`</sub>
 
+<a href="https://github.com/ankitjha1405/agentic-office"><img width="100%" alt="Agentic Office" src="./assets/lab-agentic-office.svg"></a>
+**[Agentic Office](https://github.com/ankitjha1405/agentic-office)** `OPEN SOURCE`<br>
+<sub>A software company of 55 AI agents run from Claude Code, with approval gates and Jira sync.</sub><br>
+<sub>`Claude Code` `Python`</sub>
+
 <a href="https://github.com/ankitjha1405/haunted-terminal"><img width="100%" alt="Haunted Terminal" src="./assets/lab-haunted-terminal.svg"></a>
 **[Haunted Terminal](https://github.com/ankitjha1405/haunted-terminal)** `OPEN SOURCE`<br>
 <sub>A local Gemma ghost that haunts zsh.</sub><br>
 <sub>`Gemma` `zsh` `local LLM`</sub>
 
 </td>
-<td width="33%" valign="top">
+<td width="50%" valign="top">
 
 <a href="https://product-quest-two.vercel.app"><img width="100%" alt="Product Quest" src="./assets/product-quest.gif"></a>
 **[Product Quest](https://product-quest-two.vercel.app)** `LIVE`<br>
 <sub>Practice-first learning for early-career PMs. You don't need another course, you need reps.</sub><br>
 <sub>`Next.js` `TypeScript`</sub>
 
-<a href="https://github.com/ankitjha1405/agentic-office"><img width="100%" alt="Agentic Office" src="./assets/lab-agentic-office.svg"></a>
-**[Agentic Office](https://github.com/ankitjha1405/agentic-office)** `OPEN SOURCE`<br>
-<sub>A software company of 55 AI agents run from Claude Code, with approval gates and Jira sync.</sub><br>
-<sub>`Claude Code` `Python`</sub>
+<a href="https://gtabihar.ankitjha1405.tech/"><img width="100%" alt="GTA Bihar" src="./assets/gta-bihar.gif"></a>
+**[GTA Bihar](https://gtabihar.ankitjha1405.tech/)** `GAME`<br>
+<sub>Open-world browser game on a real OpenStreetMap Patna, with real time and weather.</sub><br>
+<sub>`three.js` `OSM` `Neon`</sub>
 
 <a href="https://magical-chess.vercel.app/"><img width="100%" alt="Magical Chess 3D board" src="./assets/magical-chess.gif"></a>
 **[Magical Chess](https://magical-chess.vercel.app/)** `WebXR`<br>
 <sub>Wizard chess on your table in AR. Speak your moves, cast spells, duel online.</sub><br>
 <sub>`three.js` `WebXR` `PeerJS`</sub>
-
-</td>
-<td width="33%" valign="top">
-
-<a href="https://gtabihar.ankitjha1405.tech/"><img width="100%" alt="GTA Bihar" src="./assets/gta-bihar.gif"></a>
-**[GTA Bihar](https://gtabihar.ankitjha1405.tech/)** `GAME`<br>
-<sub>Open-world browser game on a real OpenStreetMap Patna, with real time and weather.</sub><br>
-<sub>`three.js` `OSM` `Neon`</sub>
 
 <img width="100%" alt="Oscar personal AI system" src="./assets/lab-oscar.svg"><br>
 <b>Oscar</b> <code>PRIVATE</code><br>
