@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="250" viewBox="0 0 480 250">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3a1600"/><stop offset="1" stop-color="#0b0b10"/></linearGradient>
+<radialGradient id="r" cx=".9" cy=".1" r=".7"><stop offset="0" stop-color="#FF6B00" stop-opacity=".45"/><stop offset="1" stop-color="#FF6B00" stop-opacity="0"/></radialGradient></defs>
+<rect width="480" height="250" rx="18" fill="url(#g)"/><rect width="480" height="250" rx="18" fill="url(#r)"/>
+<rect x=".5" y=".5" width="479" height="249" rx="17.5" fill="none" stroke="#FF6B00" stroke-opacity=".35"/>
+<circle cx="34" cy="38" r="5" fill="#FF6B00"><animate attributeName="opacity" values="1;.25;1" dur="2s" repeatCount="indefinite"/></circle>
+<text x="48" y="43" font-size="12" letter-spacing="1.5" fill="#FF6B00" font-weight="700" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif">LIVE · hustlkr.in</text>
+<text x="28" y="100" font-size="34" font-weight="800" fill="#fff" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif">Hustlkr</text>
+<text x="28" y="132" font-size="16" fill="#f3f4f6" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif">AI operating system for adult life</text>
+<text x="28" y="160" font-size="13" fill="#9ca3af" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif">Money plans, goal roadmaps, calculators, mentorship</text>
+<rect x="28" y="196" width="75" height="26" rx="13" fill="none" stroke="#FF6B00" stroke-opacity=".55"/><text x="66" y="213" text-anchor="middle" font-size="12" fill="#e5e7eb" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif">Next.js</text><rect x="111.19999999999999" y="196" width="83" height="26" rx="13" fill="none" stroke="#FF6B00" stroke-opacity=".55"/><text x="153" y="213" text-anchor="middle" font-size="12" fill="#e5e7eb" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif">Supabase</text><rect x="202.0" y="196" width="98" height="26" rx="13" fill="none" stroke="#FF6B00" stroke-opacity=".55"/><text x="251" y="213" text-anchor="middle" font-size="12" fill="#e5e7eb" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif">Claude API</text></svg>
