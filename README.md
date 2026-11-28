@@ -1,19 +1,15 @@
-<a href="https://ankitjha1405.vercel.app/">
-  <img width="100%" alt="Ankit Jha — Product Manager & AI Builder" src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:FF6B00,50:7C5CFF,100:22D3EE&text=Ankit%20Jha&fontColor=ffffff&fontSize=64&fontAlignY=36&desc=Product%20Manager%20%C2%B7%20AI%20Builder%20%C2%B7%20Bengaluru&descSize=18&descAlignY=58&animation=fadeIn">
-</a>
+<a href="https://ankitjha1405.vercel.app/"><img width="100%" alt="A product manager with an eye for detail — Ankit Jha" src="./assets/hero-eyes.svg"></a>
 
 <p align="center">
-  <a href="https://ankitjha1405.vercel.app/"><img alt="Typing intro" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=FF6B00&center=true&vCenter=true&width=640&lines=I+shape+MVPs+with+startups.;I+ship+my+own+AI+products+end+to+end.;Research+%E2%86%92+spec+%E2%86%92+UI+%E2%86%92+code+%E2%86%92+launch.;Currently+building+Hustlkr."></a>
+  <a href="https://ankitjha1405.vercel.app/"><img alt="Typing intro" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=2ECC71&center=true&vCenter=true&width=640&lines=I+shape+MVPs+with+startups.;I+ship+my+own+AI+products+end+to+end.;Research+%E2%86%92+spec+%E2%86%92+UI+%E2%86%92+code+%E2%86%92+launch.;Currently+building+Hustlkr."></a>
 </p>
 
 <p align="center">
   <a href="https://ankitjha1405.vercel.app/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=vercel&logoColor=white"></a>
   <a href="https://linkedin.com/in/ankitjhadesign1405/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
   <a href="https://hustlkr.in/"><img alt="Building Hustlkr" src="https://img.shields.io/badge/Building-Hustlkr-FF6B00?style=for-the-badge"></a>
-  <img alt="Profile views" src="https://komarev.com/ghpvc/?username=ankitjha1405&style=for-the-badge&color=7C5CFF&label=VIEWS">
+  <a href="https://github.com/ankitjha1405"><img alt="Contributions in the last 30 days" src="./assets/contrib-30d.svg"></a>
 </p>
-
-<br>
 
 <table>
 <tr>
@@ -41,47 +37,60 @@ open_to: PM roles, early startups,
 </tr>
 </table>
 
-## 🚀 Things I've shipped
+## 🧪 AI Experiment Lab
+
+<sub>Eight experiments, all real, all shipped. Click a tile to open it.</sub>
 
 <table>
 <tr>
-<td width="50%" valign="top">
-<a href="https://hustlkr.in/"><img width="100%" alt="Hustlkr" src="./assets/card-hustlkr.svg"></a>
-<b><a href="https://hustlkr.in/">Hustlkr</a></b> · AI operating system for adult life: financial planning, goal roadmaps, calculators and mentorship in one app.
+<td width="33%" valign="top">
+
+<a href="https://hustlkr.in/"><img width="100%" alt="Hustlkr landing page" src="./assets/hustlkr.gif"></a>
+**[Hustlkr](https://hustlkr.in/)** `LIVE`<br>
+<sub>AI operating system for adult life: money, goals, calculators, mentorship.</sub><br>
+<sub>`Next.js` `Supabase` `Claude API`</sub>
+
+<a href="https://burp-battle.vercel.app/"><img width="100%" alt="Burp Battle gameplay" src="./assets/burp-battle.gif"></a>
+**[Burp Battle](https://burp-battle.vercel.app/)** `GAME`<br>
+<sub>Party game: eat, charge, burp your rival into a wall. Sells its own ad slots over UPI.</sub><br>
+<sub>`JS` `Vercel Functions` `UPI`</sub>
+
+<a href="https://github.com/ankitjha1405/haunted-terminal"><img width="100%" alt="Haunted Terminal" src="./assets/lab-haunted-terminal.svg"></a>
+**[Haunted Terminal](https://github.com/ankitjha1405/haunted-terminal)** `OPEN SOURCE`<br>
+<sub>A local Gemma ghost that haunts zsh.</sub><br>
+<sub>`Gemma` `zsh` `local LLM`</sub>
+
 </td>
-<td width="50%" valign="top">
-<a href="https://pmforces.vercel.app/"><img width="100%" alt="PMForces" src="./assets/card-pmforces.svg"></a>
-<b><a href="https://pmforces.vercel.app/">PMForces</a></b> · AI-graded PM interview practice with Codeforces-style ratings. <a href="https://github.com/ankitjha1405/pmforces">Code</a>
+<td width="33%" valign="top">
+
+<a href="https://product-quest-two.vercel.app"><img width="100%" alt="Product Quest" src="./assets/product-quest.gif"></a>
+**[Product Quest](https://product-quest-two.vercel.app)** `LIVE`<br>
+<sub>Practice-first learning for early-career PMs. You don't need another course, you need reps.</sub><br>
+<sub>`Next.js` `TypeScript`</sub>
+
+<a href="https://github.com/ankitjha1405/agentic-office"><img width="100%" alt="Agentic Office" src="./assets/lab-agentic-office.svg"></a>
+**[Agentic Office](https://github.com/ankitjha1405/agentic-office)** `OPEN SOURCE`<br>
+<sub>A software company of 55 AI agents run from Claude Code, with approval gates and Jira sync.</sub><br>
+<sub>`Claude Code` `Python`</sub>
+
+<a href="https://magical-chess.vercel.app/"><img width="100%" alt="Magical Chess 3D board" src="./assets/magical-chess.gif"></a>
+**[Magical Chess](https://magical-chess.vercel.app/)** `WebXR`<br>
+<sub>Wizard chess on your table in AR. Speak your moves, cast spells, duel online.</sub><br>
+<sub>`three.js` `WebXR` `PeerJS`</sub>
+
 </td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/ankitjha1405/agentic-office"><img width="100%" alt="Agentic Office" src="./assets/card-agentic-office.svg"></a>
-<b><a href="https://github.com/ankitjha1405/agentic-office">Agentic Office</a></b> · A software company of 55 AI agents run from Claude Code, with approval gates and optional Jira + Confluence sync.
-</td>
-<td width="50%" valign="top">
-<a href="https://product-quest-two.vercel.app"><img width="100%" alt="Product Quest" src="./assets/card-product-quest.svg"></a>
-<b><a href="https://product-quest-two.vercel.app">Product Quest</a></b> · Practice-first learning platform for early-career product managers.
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/ankitjha1405/bolkhata"><img width="100%" alt="BolKhata" src="./assets/card-bolkhata.svg"></a>
-<b><a href="https://github.com/ankitjha1405/bolkhata">BolKhata</a></b> · Voice-first Hindi/Hinglish khata for small shops. Built for a hackathon.
-</td>
-<td width="50%" valign="top">
-<a href="https://gitavatar.vercel.app"><img width="100%" alt="GitAvatar" src="./assets/card-gitavatar.svg"></a>
-<b><a href="https://gitavatar.vercel.app">GitAvatar</a></b> · Turn any GitHub avatar into ASCII art for your profile README. <a href="https://github.com/ankitjha1405/gitavatar">Code</a>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/ankitjha1405/haunted-terminal"><img width="100%" alt="Haunted Terminal" src="./assets/card-haunted-terminal.svg"></a>
-<b><a href="https://github.com/ankitjha1405/haunted-terminal">Haunted Terminal</a></b> · A local Gemma ghost that haunts zsh.
-</td>
-<td width="50%" valign="top">
-<a href="https://loan24-onboarding.vercel.app"><img width="100%" alt="Loan24 Onboarding" src="./assets/card-loan24.svg"></a>
-<b><a href="https://loan24-onboarding.vercel.app">Loan24 Onboarding</a></b> · Mobile-first lending onboarding with verification and an escalation ladder to human handover.
+<td width="33%" valign="top">
+
+<a href="https://gtabihar.ankitjha1405.tech/"><img width="100%" alt="GTA Bihar" src="./assets/gta-bihar.gif"></a>
+**[GTA Bihar](https://gtabihar.ankitjha1405.tech/)** `GAME`<br>
+<sub>Open-world browser game on a real OpenStreetMap Patna, with real time and weather.</sub><br>
+<sub>`three.js` `OSM` `Neon`</sub>
+
+<img width="100%" alt="Oscar personal AI system" src="./assets/lab-oscar.svg"><br>
+<b>Oscar</b> <code>PRIVATE</code><br>
+<sub>My personal AI system: one brain on Telegram, specialist agents, approval tiers, one task board.</sub><br>
+<sub>`Claude` `MCP` `Telegram`</sub>
+
 </td>
 </tr>
 </table>
@@ -105,8 +114,8 @@ open_to: PM roles, early startups,
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=ankitjha1405&theme=tokyonight&hide_border=true&background=0D1117&ring=FF6B00&fire=FF6B00&currStreakLabel=FF6B00">
-    <img width="49%" alt="GitHub streak" src="https://streak-stats.demolab.com?user=ankitjha1405&hide_border=true&ring=FF6B00&fire=FF6B00&currStreakLabel=FF6B00">
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=ankitjha1405&theme=tokyonight&hide_border=true&background=0D1117&ring=2ECC71&fire=2ECC71&currStreakLabel=2ECC71">
+    <img width="49%" alt="GitHub streak" src="https://streak-stats.demolab.com?user=ankitjha1405&hide_border=true&ring=2ECC71&fire=2ECC71&currStreakLabel=2ECC71">
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=ankitjha1405&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&langs_count=6">
@@ -114,12 +123,8 @@ open_to: PM roles, early startups,
   </picture>
 </p>
 
-<p align="center">
-  <img width="70%" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=ankitjha1405&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&icon_color=FF6B00&title_color=FF6B00">
-</p>
-
 ## 🤝 Let's build
 
 Hiring a PM, building something with AI, or want honest feedback on your product? Ping me on [LinkedIn](https://linkedin.com/in/ankitjhadesign1405/) or via my [portfolio](https://ankitjha1405.vercel.app/).
 
-<img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:22D3EE,50:7C5CFF,100:FF6B00">
+<img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:2ECC71,100:0d0f0c">
