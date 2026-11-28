@@ -52,10 +52,10 @@ open_to: PM roles, early startups,
 
 <hr>
 
-<a href="https://burp-battle.vercel.app/"><img width="100%" alt="Burp Battle gameplay" src="./assets/burp-battle.gif"></a>
-**[Burp Battle](https://burp-battle.vercel.app/)** `GAME`<br>
-<sub>Party game: eat, charge, burp your rival into a wall. Sells its own ad slots over UPI.</sub><br>
-<sub>`JS` `Vercel Functions` `UPI`</sub>
+<img width="100%" alt="Oscar personal AI system" src="./assets/lab-oscar.svg"><br>
+<b>Oscar</b> <code>PRIVATE</code><br>
+<sub>My personal AI system: one brain on Telegram, specialist agents, approval tiers, one task board.</sub><br>
+<sub>`Claude` `MCP` `Telegram`</sub>
 
 <hr>
 
@@ -90,17 +90,17 @@ open_to: PM roles, early startups,
 
 <hr>
 
+<a href="https://burp-battle.vercel.app/"><img width="100%" alt="Burp Battle gameplay" src="./assets/burp-battle.gif"></a>
+**[Burp Battle](https://burp-battle.vercel.app/)** `GAME`<br>
+<sub>Party game: eat, charge, burp your rival into a wall. Sells its own ad slots over UPI.</sub><br>
+<sub>`JS` `Vercel Functions` `UPI`</sub>
+
+<hr>
+
 <a href="https://magical-chess.vercel.app/"><img width="100%" alt="Magical Chess 3D board" src="./assets/magical-chess.gif"></a>
 **[Magical Chess](https://magical-chess.vercel.app/)** `WebXR`<br>
 <sub>Wizard chess on your table in AR. Speak your moves, cast spells, duel online.</sub><br>
 <sub>`three.js` `WebXR` `PeerJS`</sub>
-
-<hr>
-
-<img width="100%" alt="Oscar personal AI system" src="./assets/lab-oscar.svg"><br>
-<b>Oscar</b> <code>PRIVATE</code><br>
-<sub>My personal AI system: one brain on Telegram, specialist agents, approval tiers, one task board.</sub><br>
-<sub>`Claude` `MCP` `Telegram`</sub>
 
 <hr>
 
